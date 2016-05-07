@@ -1,0 +1,1 @@
+> I heard a rumor that I was a direct inspiration for Urs's "no asshole rule".
