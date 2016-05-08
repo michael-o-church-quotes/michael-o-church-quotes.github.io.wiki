@@ -1,3 +1,7 @@
+## Davos is a Nazi Rally
+
+> The Google founders clearly have links to some evil people. If you attend the neo-Nazi rally in Davos or the Bilderberg Group, you're meeting up with some rotten human beings who have both the power and the desire to do the world harm.
+
 ## Uber Was Designed For Rape
 
 >  Uber I will give high marks for potential, but it was founded to facilitate date rape
