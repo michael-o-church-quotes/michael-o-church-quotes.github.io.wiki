@@ -1,3 +1,7 @@
+## Destroy Your Work Foes
+
+> You don't want a reputation for being slow. If that happens, fight it. You may have to work faster, you may have to destroy the person who is bad-mouthing your work and saying things are taking too long.
+
 ## Murder
 
 >  As far as I'm concerned, if you "pick up a phone" on a private, powerless, employee-level person, or if you ruin someone's career with a bad reference, and the targeted person acquires proof of what happened, it should be legal for that person to use violence, up to killing, in retaliation. It should be obvious that I don't support killing the well-connected just because they are such. If you have social connections, then fine; good for you. If you use them for bad purposes (e.g. you "pick up a phone" and make someone unfundable or unemployable) your skull gets broken, and you might die painfully because examples must be made. That is how it should be. I support radical honesty and the most honest way to deal with passive-agressive socially violent people is to kill them.
