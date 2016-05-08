@@ -1,3 +1,7 @@
+## Human Resources Employees Routinely Take 5-Figure Bribes
+
+> So why do HR offices like making performance reviews part of the transfer packet? Side money. It's an empirical fact that, when a company makes performance reviews part of the transfer packet, salaries demanded by HR professionals go down by about 15 percent. Why? If an employee’s manager departs or his team is shuttered, the only record of his relationship to that manager is in the performance reviews, and HR can have them changed. A $10,000 payment to someone in the HR office can pay off tenfold, in the long run, if it helps an employee transfer to the "star team", get better assignments, and be promoted faster. Performance reviews that are part of an employee’s transfer packet are called "Enron-style" for a reason. They generate a huge market for unethical side payments (typically estimated at $2,500 per employee).
+
 ## Davos is a Nazi Rally
 
 > The Google founders clearly have links to some evil people. If you attend the neo-Nazi rally in Davos or the Bilderberg Group, you're meeting up with some rotten human beings who have both the power and the desire to do the world harm.
