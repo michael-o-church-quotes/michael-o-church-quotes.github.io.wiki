@@ -1,0 +1,1 @@
+> For all this time, I thought women held some kind of power. But the truth is, that if I am alive at sunrise, June 12, they never existed. I hold the fucking power! 
