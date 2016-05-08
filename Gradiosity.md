@@ -28,3 +28,11 @@
 
 > Just realized that I am one of the world's leading experts on a future event, which is the Decline and Fall of the Silicon Valley Empire.
 
+## Power of Y-Combinator
+
+> YC Research exists because of my Oct. 1 blog post.
+
+> > really? That is quite a stretch.
+
+> it seems so, but they've been obsessively following me for 2 years.
+
