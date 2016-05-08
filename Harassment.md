@@ -1,1 +1,0 @@
-> I'm a bit older and darker than most people, and if you CC'd my manager on that sort of an email to me without my permission, I would make sure that you weren't part of the company within 6 months. I'd furtively set fires in your personal life (and you'd have no idea that it was me) to make you unable to perform at work, if that's what it took.
